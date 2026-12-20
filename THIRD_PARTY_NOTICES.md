@@ -34,7 +34,7 @@ This Skill describes a Vercel/Geist-inspired visual language. It is not presente
 - Local changes: component/geometry contracts, Visio and asset discovery, Tabler-default search/vendor tooling, SVG safety checks, paper-width review, reproducibility artifacts, and a density contract
 - Upstream root license: no root license file was declared at the recorded revision
 
-Do not assume that this repository's root MIT license relicenses the vendored Skill. Small utility portions retain the MIT notices recorded in `.agents/skills/academic-figures-drawer/references/THIRD_PARTY_NOTICES.md`.
+Do not assume that this repository's root MITNC-1.0 license relicenses the vendored Skill. Small utility portions retain the MIT notices recorded in `.agents/skills/academic-figures-drawer/references/THIRD_PARTY_NOTICES.md`.
 
 The Skill uses Tabler Icons as its default external pictogram source. The complete Tabler library is not bundled; selected icons are downloaded from the official repository and retain the MIT notice in `.agents/skills/academic-figures-drawer/references/TABLER_ICONS_LICENSE.txt`.
 
@@ -58,4 +58,4 @@ Model and provider logos are trademarks of their owners and are used only to ide
 
 `nature-shared` is included because `$nature-writing` references it through relative paths. The vendored copy excludes local caches and generated runtime artifacts. The previous `nature-figure` Skill has been removed and replaced by `$academic-figures-drawer`.
 
-The root MIT license applies only to original material in this repository. Vendored components retain their own licenses.
+The root MITNC-1.0 license applies only to original material in this repository. Vendored components retain their own licenses.
